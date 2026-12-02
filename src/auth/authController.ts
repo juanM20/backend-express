@@ -1,6 +1,6 @@
 import { type Request, type Response } from 'express';
 import jwt from 'jsonwebtoken';
-import { prisma } from '../../lib/prisma';
+import { prisma } from '../../lib/prisma.js';
 
 const SECRET_KEY = process.env.JWT_SECRET || '';
 

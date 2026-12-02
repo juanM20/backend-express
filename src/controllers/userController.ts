@@ -1,5 +1,5 @@
 import { type Request, type Response } from 'express';
-import { prisma } from '../../lib/prisma';
+import { prisma } from '../../lib/prisma.js';
 
 export const getUsers = async (req: Request, res: Response): Promise<void> => {
   try {
